@@ -1,0 +1,131 @@
+<script type="text/javascript">
+ atOptions = {
+  'key' : 'c9d884c7216d189dd41993f4f5a514d2',
+  'format' : 'iframe',
+  'height' : 60,
+  'width' : 468,
+  'params' : {}
+ };
+</script>
+<script type="text/javascript" src="//www.highperformanceformat.com/c9d884c7216d189dd41993f4f5a514d2/invoke.js"></script>
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+  <meta charset="UTF-8">
+  <title>Happy Diwali</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <style>
+    body {
+      font-family: 'Noto Sans Devanagari', Arial, sans-serif;
+      text-align: center;
+      background: #2c0a00;
+      color: #fff;
+      margin: 0;
+      padding: 10px;
+    }
+    .card {
+      max-width: 95%;
+      margin: auto;
+      padding: 15px;
+      background: #3a0f00;
+      border-radius: 15px;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.5);
+    }
+    img {
+      width: 100%;
+      max-width: 320px;
+      border-radius: 12px;
+      border: 3px solid gold;
+      box-shadow: 0 0 20px gold;
+    }
+    h1 {
+      font-size: 22px;
+      color: #ffd700;
+      margin: 12px 0 5px;
+      text-shadow: 0 0 8px #ff6600;
+    }
+    p {
+      font-size: 16px;
+      margin: 8px 0;
+      line-height: 1.4;
+    }
+    input {
+      width: 90%;
+      max-width: 280px;
+      padding: 10px;
+      border: none;
+      border-radius: 8px;
+      font-size: 15px;
+      text-align: center;
+    }
+    .share-btn {
+      margin-top: 15px;
+      display: inline-block;
+      background: #25d366;
+      color: white;
+      padding: 12px 20px;
+      border-radius: 30px;
+      font-size: 16px;
+      text-decoration: none;
+      font-weight: bold;
+      box-shadow: 0 3px 12px rgba(0,0,0,0.3);
+    }
+    .share-btn:hover {
+      background: #1ebe5d;
+    }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <img src="lakmi.gif" alt="Diwali Image">
+
+    <h1 id="message">✨ दीपों का त्योहार ✨</h1>
+    <p id="submsg">आपको और आपके परिवार को दिवाली की शुभकामनाएँ!</p>
+
+    <input type="text" id="nameInput" placeholder="यहाँ अपना नाम लिखें">
+    <br>
+    <a href="#" id="shareBtn" class="share-btn">📲 WhatsApp पर शेयर करें</a>
+  </div>
+
+  <script>
+    // URL से नाम पढ़ना
+    const params = new URLSearchParams(window.location.search);
+    const sender = params.get("from");
+    if (sender) {
+      document.getElementById("submsg").textContent =
+        "✨ " + sender + " की ओर से आपको और आपके परिवार को दीपावली की ढेर सारी शुभकामनाएँ! ✨";
+    }
+
+    // WhatsApp Direct Share
+    document.getElementById("shareBtn").addEventListener("click", function(e){
+      e.preventDefault();
+      const name = document.getElementById("nameInput").value.trim();
+      if (!name) {
+        alert("कृपया पहले अपना नाम लिखें!");
+        return;
+      }
+
+      // link बनाना
+      const url = window.location.origin + window.location.pathname + "?from=" + encodeURIComponent(name);
+
+      // Final WhatsApp Message
+      const text = "✨ " + name + " की ओर से आपको और आपके परिवार को दीपावली की ढेर सारी शुभकामनाएँ! ✨\n\n" +
+                   "👉 इस संदेश को अपना नाम बदलकर आगे भेजने के लिए यहाँ खोलें: " + url;
+
+      // WhatsApp direct share
+      const whatsappUrl = "https://wa.me/?text=" + encodeURIComponent(text);
+      window.open(whatsappUrl, "_blank");
+    });
+  </script>
+</body>
+</html>
+<script type="text/javascript">
+ atOptions = {
+  'key' : 'c9d884c7216d189dd41993f4f5a514d2',
+  'format' : 'iframe',
+  'height' : 60,
+  'width' : 468,
+  'params' : {}
+ };
+</script>
+<script type="text/javascript" src="//www.highperformanceformat.com/c9d884c7216d189dd41993f4f5a514d2/invoke.js"></script>
